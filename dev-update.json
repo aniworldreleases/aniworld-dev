@@ -1,7 +1,7 @@
 {
-    "versionCode": 251,
-    "versionName": "2.2.31-dev",
-    "releaseNotes": "Aktualisierter AniWorld-Devbuild.",
-    "apkUrl": "https://github.com/aniworldreleases/aniworld-dev/releases/download/v2.2.31-dev/aniworld-design.apk",
-    "sha256": "13BEF8098AF3CF0BFD6AE3FB66539AA5E63E36A34A76BD7DA33CD8AB812CA72D"
+  "versionCode": 252,
+  "versionName": "2.2.32-dev",
+  "releaseNotes": "Die Profilverwaltung öffnet sich schneller: Profildaten werden direkt angezeigt, Einladungsstatus und Freischaltungsbestätigungen laden im Hintergrund.",
+  "apkUrl": "https://github.com/aniworldreleases/aniworld-dev/releases/download/v2.2.32-dev/aniworld-design.apk",
+  "sha256": "E0F85C596E9A7EF702D087B9DD2EF542A99A0ACAF5CFCFA7E379B49A2AFF1D0B"
 }
