@@ -1,0 +1,7 @@
+{
+  "versionCode": 250,
+  "versionName": "2.2.30-dev",
+  "releaseNotes": "Devbuild-Updates kommen jetzt aus dem GitHub-Pre-release von aniworld-dev. Der Download des APK-Release-Assets wird im Browser gestartet.",
+  "apkUrl": "https://github.com/aniworldreleases/aniworld-dev/releases/download/v2.2.30-dev/aniworld-design.apk",
+  "sha256": "E5894EEE1BB4A974B5923423BD99DFF8C6BFF55F2C3D39EB72ADC705985BF4BB"
+}
