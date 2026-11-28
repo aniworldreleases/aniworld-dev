@@ -1,7 +1,7 @@
 {
-  "versionCode": 252,
-  "versionName": "2.2.32-dev",
-  "releaseNotes": "Die Profilverwaltung öffnet sich schneller: Profildaten werden direkt angezeigt, Einladungsstatus und Freischaltungsbestätigungen laden im Hintergrund.",
-  "apkUrl": "https://github.com/aniworldreleases/aniworld-dev/releases/download/v2.2.32-dev/aniworld-design.apk",
-  "sha256": "E0F85C596E9A7EF702D087B9DD2EF542A99A0ACAF5CFCFA7E379B49A2AFF1D0B"
+  "versionCode": 253,
+  "versionName": "2.2.33-dev",
+  "releaseNotes": "Das Profilbild im Profilbutton wird beim Start direkt aus dem lokalen Avatar-Cache angezeigt und im Hintergrund aktualisiert.",
+  "apkUrl": "https://github.com/aniworldreleases/aniworld-dev/releases/download/v2.2.33-dev/aniworld-design.apk",
+  "sha256": "89226ED09F6D8A8A44FEC99C98AF6EF7DAF6549D5C6929F3D98DF5E6F6E2CFDC"
 }
