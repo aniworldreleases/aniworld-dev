@@ -1,7 +1,7 @@
 {
-  "versionCode": 253,
-  "versionName": "2.2.33-dev",
-  "releaseNotes": "Das Profilbild im Profilbutton wird beim Start direkt aus dem lokalen Avatar-Cache angezeigt und im Hintergrund aktualisiert.",
-  "apkUrl": "https://github.com/aniworldreleases/aniworld-dev/releases/download/v2.2.33-dev/aniworld-design.apk",
-  "sha256": "89226ED09F6D8A8A44FEC99C98AF6EF7DAF6549D5C6929F3D98DF5E6F6E2CFDC"
+  "versionCode": 254,
+  "versionName": "2.2.34-dev",
+  "releaseNotes": "Der Profilbutton bleibt auch bei nicht erreichbarem Backend sichtbar. Profilbild und Profilzugriff bleiben verfügbar; Glocke und Sprachauswahl behalten ihre Position.",
+  "apkUrl": "https://github.com/aniworldreleases/aniworld-dev/releases/download/v2.2.34-dev/aniworld-design.apk",
+  "sha256": "C8B9E5E6B3DE104ACD2598EAF60FCF16C2F4AEC2FE47CCA9EF3E50239562B367"
 }
